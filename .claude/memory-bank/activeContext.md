@@ -10,11 +10,12 @@
 - [x] 2026-11-29 손 실행 6회·클라우드 실행 9회 검증, 예약 2개 생성, 테스트 데이터 정리, Codex 최종 리뷰 반영
 - [x] 2026-11-29 「오늘」을 「하루」 날짜별 DB로 바꾸고 꾸밈(요일 아이콘·콜아웃), GitHub private 레포 push
 - [x] 2026-11-30 반복 일정 3개 · 아침 브리핑 예약 · ⑤ 날짜를 셸 KST로(11/30 버그) · 디스코드 알림 규칙
+- [x] 2026-11-30 하루 DB를 허브로, 업무 맨 위 카드 갤러리, 겹침 판정은 「하루 실행 기록」 페이지로
 
 ## 팀에 물어볼 것
 - 회사 태스크 진행 로그를 개인 노션에 써도 되나 (설계 문서 04 미결과 같은 주제)
 
 ## Next
-- 진행중: 단계 8/8 · .claude/plans/notion-daily-routine.md · 시작 git 아님 · 남은 것: 행 6 3일 관찰
-- 예약: 저녁 trig_01TtJA9vrjCzxyU4sPM8x5QF · 아침 trig_01Hs9E1K3XJaTopU6HwPGvHb (claude.ai/code/routines)
-- 12.02 아침: 3일치 「하루」 그날 페이지 03·History 확인 → 멈춘 실행 없으면 plan을 done으로
+- 관찰: 12.01 아침 새 하루 페이지 전체 양식·일정 / 12.02 notion-daily-routine 행 6 3일치 → done
+- 알림: 사용자가 폰 Claude 앱·/config 푸시 설정하면 시험 푸시 → 오면 ⑤·브리핑 알림을 푸시로
+- 예약: 저녁 trig_01TtJA9vrjCzxyU4sPM8x5QF · 아침 trig_01Hs9E1K3XJaTopU6HwPGvHb · 브리핑 trig_013Cfnqc96G75dsj7k11WFBh
