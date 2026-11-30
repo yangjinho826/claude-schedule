@@ -17,5 +17,5 @@
 
 ## Next
 - 관찰: 오늘 23:59 첫 저녁(월) / 12.01 07:58 `01. 이체`·푸시, 23:59 `NN. 운동` → 12.02 행 6 done
-- 주차장: ⓪ 「transparency transparent」→ availability · ②에 「알려줘」 규칙 (v3 plan done/routine-skill.md)
+- 주차장: ②에 「알려줘」 → 🔔 규칙 · 정확한 시각 푸시 · 응답 없음 재시도 대신 묻기 (v3 plan done/routine-skill.md)
 - 예약: 저녁 trig_01TtJA9vrjCzxyU4sPM8x5QF · 아침 trig_01Hs9E1K3XJaTopU6HwPGvHb · 브리핑 trig_013Cfnqc96G75dsj7k11WFBh
