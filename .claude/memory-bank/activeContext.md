@@ -16,6 +16,5 @@
 - 회사 태스크 진행 로그를 개인 노션에 써도 되나 (설계 문서 04 미결과 같은 주제)
 
 ## Next
-- 관찰: 12.01 아침 새 하루 페이지 전체 양식·일정 / 12.02 notion-daily-routine 행 6 3일치 → done
-- 알림: 사용자가 폰 Claude 앱·/config 푸시 설정하면 시험 푸시 → 오면 ⑤·브리핑 알림을 푸시로
+- 관찰: 12.01 아침 새 하루 페이지 전체 양식·일정·푸시 도착(정리·브리핑) / 12.02 notion-daily-routine 행 6 → done
 - 예약: 저녁 trig_01TtJA9vrjCzxyU4sPM8x5QF · 아침 trig_01Hs9E1K3XJaTopU6HwPGvHb · 브리핑 trig_013Cfnqc96G75dsj7k11WFBh
