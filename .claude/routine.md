@@ -10,4 +10,4 @@
 ## 예약
 - 저녁 반영 · trig_01TtJA9vrjCzxyU4sPM8x5QF · 꺼 둠 (26.12.01 아침 정리 하나로) · 지우기는 claude.ai 예약 화면에서
 - 아침 정리 · trig_01Hs9E1K3XJaTopU6HwPGvHb · 매일 07:58 · 규칙 페이지 ⑤ 아침 정리
-- 아침 브리핑 · trig_013Cfnqc96G75dsj7k11WFBh · 평일 07:58 · https://app.notion.com/p/3dda6161032980e7a8efd14dc8287d7c
+- 아침 브리핑 · trig_013Cfnqc96G75dsj7k11WFBh · 평일 07:58 · https://app.notion.com/p/3dda6161032980e7a8efd14dc8287d7c · 환경 env_0179vdMnWooXVvjo4QJTDEXU (26.12.09 사용자가 만듦 — 허용 도메인 Yahoo query1·query2 · m.stock.naver.com)
