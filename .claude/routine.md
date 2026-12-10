@@ -1,6 +1,7 @@
 # 예약 설정 — /routine 스킬이 읽는다 (칸: 값 · 한 줄에 한 칸)
 
-규칙 페이지: https://app.notion.com/p/40ba616103298185b50be5b250e45798  (⓪ [반복 할 일] · ⑤ 아침 정리)
+규칙 페이지: https://app.notion.com/p/40ba616103298185b50be5b250e45798  (⑤ 아침 정리)
+반복 할 일: 일정 메모함 https://app.notion.com/p/428a616103298087800cfa1aa6f474af 맨 아래 「## 🔁 반복」 칸 (날짜 줄 없이 - <주기> <이름>, 26.12.10부터)
 새 규칙 페이지 DB: collection://1c9a6161-0329-817d-ab63-000b3e9e2b0c (Private메모DB) · 메모=제목 · 대분류 개인 · 중분류 프롬프트 · 소분류 자료 · 작성 날짜=오늘
 환경: env_01XAyYVoQ1BT1b6o2Ko1WTb7
 모델: claude-sonnet-5-5
